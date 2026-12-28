@@ -19,9 +19,9 @@
 One packaging system turned into a run of posts: flavour story, premium offer, and a Halloween drop that keeps the same pack and type in a completely different mood.
 
 <p align="center">
-  <img src="corn-blast-1.jpg" width="290">
-  <img src="corn-blast-2.jpg" width="290">
-  <img src="corn-blast-3.jpg" width="290">
+  <img src="corn-blast-1.jpg" width="250">
+  <img src="corn-blast-2.jpg" width="250">
+  <img src="corn-blast-3.jpg" width="250">
 </p>
 
 ## 02 · Adrenaline Gaming
@@ -67,7 +67,7 @@ A 2027 calendar built around twelve portraits, one per month, under the رؤية
 
 <p align="center">
   <img src="calendar-2027-poster.jpg" width="400">
-  <img src="calendar-2027-january.png" width="300">
+  <img src="calendar-2027-january.png" width="260">
 </p>
 
 ---
