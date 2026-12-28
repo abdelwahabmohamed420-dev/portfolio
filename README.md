@@ -19,9 +19,9 @@
 One packaging system turned into a run of posts: flavour story, premium offer, and a Halloween drop that keeps the same pack and type in a completely different mood.
 
 <p align="center">
-  <img src="corn-blast-1.jpg" width="250">
-  <img src="corn-blast-2.jpg" width="250">
-  <img src="corn-blast-3.jpg" width="250">
+  <img src="corn-blast-1.jpg" height="320">
+  <img src="corn-blast-2.jpg" height="320">
+  <img src="corn-blast-3.jpg" height="320">
 </p>
 
 ## 02 · Adrenaline Gaming
